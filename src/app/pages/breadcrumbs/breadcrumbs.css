@@ -1,0 +1,88 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f9f9f9;
+    padding: 40px;
+    color: #333;
+}
+
+.example {
+    background: #fff;
+    padding: 25px;
+    margin-bottom: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+h2 {
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+    color: #555;
+}
+
+.breadcrumb ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.breadcrumb li {
+    display: flex;
+    align-items: center;
+}
+
+.breadcrumb a {
+    text-decoration: none;
+    color: #007bff;
+    transition: color 0.2s;
+}
+
+.breadcrumb a:hover {
+    color: #0056b3;
+    text-decoration: underline;
+}
+
+.breadcrumb li.active {
+    color: #6c757d;
+    pointer-events: none; 
+}
+
+.bc-arrows li + li::before {
+    content: " \203A ";
+    padding: 0 10px;
+    color: #ccc;
+    font-size: 1.2rem;
+}
+
+.bc-slashes li + li::before {
+    content: "/";
+    padding: 0 12px;
+    color: #999;
+    font-weight: 300;
+}
+
+.bc-pills li {
+    margin-right: 8px;
+}
+
+.bc-pills a, .bc-pills li.active {
+    padding: 6px 15px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+}
+
+.bc-pills a {
+    background-color: #e9ecef;
+    color: #495057;
+}
+
+.bc-pills a:hover {
+    background-color: #dee2e6;
+    text-decoration: none;
+}
+
+.bc-pills li.active {
+    background-color: #007bff;
+    color: white;
+}

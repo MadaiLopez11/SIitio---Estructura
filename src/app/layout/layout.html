@@ -1,0 +1,33 @@
+<header class="topbar">
+    <div class="topbar-left">
+        <div class="brand">Sitio Estructura</div>
+
+        <nav class="menu">
+            <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">Inicio</a>
+            <a routerLink="/elementos" routerLinkActive="active">Elementos</a>
+            <a routerLink="/menu" routerLinkActive="active">Menú</a>
+            <a routerLink="/breadcrumbs" routerLinkActive="active">Breadcrumbs</a>
+            <a routerLink="/mapa-sitio" routerLinkActive="active">Mapa del sitio</a>
+            <a routerLink="/busqueda" routerLinkActive="active">Búsqueda</a>
+        </nav>
+    </div>
+
+    
+    <form class="search-bar" (submit)="$event.preventDefault(); goSearch()">
+        <input type="search" placeholder="Buscar contenido…" [(ngModel)]="quickQuery" name="quickQuery"
+            aria-label="Buscar" />
+        <button type="submit">Ir</button>
+    </form>
+
+   
+
+</header>
+
+<main class="content">
+    <app-breadcrumbs></app-breadcrumbs>
+    <router-outlet></router-outlet>
+</main>
+
+<footer class="footer">
+    <small>Desarrollo Web Profesional</small>
+</footer>

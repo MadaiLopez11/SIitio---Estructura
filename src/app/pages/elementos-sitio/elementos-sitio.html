@@ -1,0 +1,98 @@
+<div class="elements-wrapper">
+  <header class="page-header">
+    <h1>Guía de Estilo y Elementos</h1>
+    <p>Biblioteca de componentes reutilizables del sistema.</p>
+  </header>
+
+  <section class="element-section">
+    <h2 class="section-title"><i class="icon">Aa</i> Tipografía</h2>
+    <div class="element-card typography-showcase">
+      <h1>Encabezado H1 <small>Bold 2.5rem</small></h1>
+      <h2>Encabezado H2 <small>Bold 2rem</small></h2>
+      <h3>Encabezado H3 <small>SemiBold 1.75rem</small></h3>
+      <h4>Encabezado H4 <small>Medium 1.5rem</small></h4>
+      <h5>Encabezado H5 <small>Medium 1.25rem</small></h5>
+      <h6>Encabezado H6 <small>Medium 1rem</small></h6>
+    </div>
+  </section>
+
+  <section class="element-section">
+    <h2 class="section-title"><i class="icon">🔘</i> Botones</h2>
+    <div class="element-card">
+      <div class="group">
+        <h5>Variantes Modernas</h5>
+        <div class="button-row">
+          <button class="btn btn-primary">Primary</button>
+          <button class="btn btn-secondary">Secondary</button>
+          <button class="btn btn-success">Success</button>
+          <button class="btn btn-danger">Danger</button>
+          <button class="btn btn-outline-primary">Outline</button>
+        </div>
+      </div>
+      <div class="group">
+        <h5>Tamaños</h5>
+        <div class="button-row">
+          <button class="btn btn-primary btn-lg">Grande</button>
+          <button class="btn btn-primary">Normal</button>
+          <button class="btn btn-primary btn-sm">Pequeño</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="element-section">
+    <h2 class="section-title"><i class="icon">📝</i> Formularios</h2>
+    <div class="element-card">
+      <div class="row">
+        <div class="col-md-6 mb-3">
+          <label class="form-label">Correo Electrónico</label>
+          <input type="email" class="form-control" placeholder="nombre@ejemplo.com">
+        </div>
+        <div class="col-md-6 mb-3">
+          <label class="form-label">Password</label>
+          <input type="password" class="form-control" placeholder="••••••••">
+          <div class="form-text">Mínimo 8 caracteres.</div>
+        </div>
+      </div>
+      <div class="mb-3">
+        <label class="form-label">Datalist ejemplo</label>
+        <input class="form-control" list="datalistOptions" placeholder="Escribe para buscar...">
+        <datalist id="datalistOptions">
+          <option value="San Francisco">
+          <option value="New York">
+        </datalist>
+      </div>
+      <div class="form-check mb-3">
+        <input type="checkbox" class="form-check-input" id="check1">
+        <label class="form-check-label" for="check1">Acepto los términos y condiciones</label>
+      </div>
+      <button class="btn btn-primary w-100">Enviar Formulario</button>
+    </div>
+  </section>
+
+  <section class="element-section">
+    <h2 class="section-title"><i class="icon">📦</i> Otros Componentes</h2>
+    <div class="row">
+      <div class="col-md-6">
+        <div class="element-card h-100">
+          <div class="card-header-custom">Encabezado de Tarjeta</div>
+          <div class="p-3">
+            <h5 class="fw-bold">Título de tarjeta</h5>
+            <p class="text-muted">Contenido de ejemplo con un estilo más limpio y espaciado.</p>
+            <a href="#" class="btn btn-primary btn-sm">Acción</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="element-card h-100">
+          <ul class="custom-list-group">
+            <li class="active">Elemento activo</li>
+            <li>Un segundo elemento</li>
+            <li>Un tercer elemento</li>
+            <li class="disabled">Elemento deshabilitado</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
